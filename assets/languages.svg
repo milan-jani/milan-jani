@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="266" height="99" viewBox="0 0 266 99" role="img" aria-label="Languages: Python · SQL · C++, Shell scripting">
+  <rect x=".5" y=".5" width="265" height="98" rx="10" fill="#1d1c32" stroke="#45415e"/>
+  <g transform="translate(15 16)" fill="none" stroke="#c7b4ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m7 4-5 5 5 5m8-10 5 5-5 5m-2-13-4 18"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif"><text x="45" y="32" font-size="18" font-weight="600" fill="#c7b4ff">Languages</text><g x="16" font-size="15" fill="#e8e5f3"><text x="17" y="59">Python · SQL · C++</text><text x="17" y="80">Shell scripting</text></g></g>
+</svg>

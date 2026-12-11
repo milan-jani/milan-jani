@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="266" height="99" viewBox="0 0 266 99" role="img" aria-label="Databases: PostgreSQL · MySQL, SQLite">
+  <rect x=".5" y=".5" width="265" height="98" rx="10" fill="#1d1c32" stroke="#45415e"/>
+  <g transform="translate(15 16)" fill="none" stroke="#9ce0d1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><ellipse cx="11" cy="4" rx="8" ry="3"/><path d="M3 4v12c0 4 16 4 16 0V4M3 10c0 4 16 4 16 0"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif"><text x="45" y="32" font-size="18" font-weight="600" fill="#9ce0d1">Databases</text><g x="16" font-size="15" fill="#e8e5f3"><text x="17" y="59">PostgreSQL · MySQL</text><text x="17" y="80">SQLite</text></g></g>
+</svg>

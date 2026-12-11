@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="248" viewBox="0 0 1080 248" role="img" aria-labelledby="title desc">
+  <title id="title">Milan Jani | Data Engineer</title>
+  <desc id="desc">Three database layers lift apart as mint-colored signals travel across an isometric grid.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .plate { animation: lift 6s ease-in-out infinite; }
+      .base { --lift: -3px; }
+      .middle { --lift: -14px; }
+      .cap { --lift: -26px; }
+      .packet { animation: travel 6s linear infinite; }
+      .outbound { animation-delay: -3s; }
+      .return { animation-delay: -4s; }
+    }
+    @keyframes lift {
+      0%, 12%, 100% { transform: translateY(0); }
+      46%, 57% { transform: translateY(var(--lift)); }
+    }
+    @keyframes travel {
+      0% { stroke-dashoffset: 12; opacity: 0; }
+      7%, 58% { opacity: 1; }
+      70%, 100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#191735"/><stop offset=".55" stop-color="#292451"/><stop offset="1" stop-color="#413875"/></linearGradient>
+    <linearGradient id="face" x2="1" y2=".6"><stop stop-color="#6d61b8"/><stop offset=".55" stop-color="#423a86"/><stop offset="1" stop-color="#302d64"/></linearGradient>
+    <linearGradient id="lid" x2=".8" y2="1"><stop stop-color="#bcb2ff"/><stop offset=".5" stop-color="#8575dc"/><stop offset="1" stop-color="#5d57b3"/></linearGradient>
+    <linearGradient id="fade"><stop offset=".28" stop-color="black"/><stop offset=".8" stop-color="white"/></linearGradient>
+    <pattern id="grid" width="48" height="28" patternUnits="userSpaceOnUse"><path d="M0 0 48 28M48 0 0 28" fill="none" stroke="#c8bfff" stroke-width=".7" opacity=".36"/></pattern>
+    <mask id="grid-mask"><rect width="1080" height="248" fill="url(#fade)"/></mask>
+    <g id="layer" stroke-linejoin="round"><path d="m-79 0 79 38 79-38v12L0 50l-79-38Z" fill="url(#face)" stroke="#a49be1"/><path d="M0-38 79 0 0 38-79 0Z" fill="url(#lid)" stroke="#d0c7ff"/><path d="m-63 12 15 7" stroke="#b5fae6" stroke-width="2.5" stroke-linecap="round"/></g>
+  </defs>
+  <rect width="1080" height="248" rx="16" fill="url(#sky)"/>
+  <svg x="0" y="0" width="1080" height="248"><rect y="0" width="1080" height="248" rx="16" fill="url(#grid)" mask="url(#grid-mask)"/></svg>
+  <g fill="none" stroke-linejoin="round" stroke="#ac9bfc" stroke-width="2">
+    <path id="input" pathLength="100" d="m668 173 38 19 96-47"/>
+    <path id="output" pathLength="100" d="m872 173 81 39 82-40"/>
+    <path id="back" pathLength="100" d="m899 112 57-28 40 20 52-26"/>
+    <path d="m651 196 55 27 72-36m139-65 41-20 35 17" stroke="#89dbcc" stroke-width="1.6"/>
+  </g>
+  <g fill="none" stroke="#bcffe9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 110">
+    <use class="packet" href="#input" opacity="0"/>
+    <use class="packet outbound" href="#output" opacity="0"/>
+    <use class="packet return" href="#back" opacity="0"/>
+  </g>
+  <g fill="#a9efda"><circle cx="668" cy="173" r="3.4"/><circle cx="1035" cy="172" r="3.4"/><circle cx="1048" cy="78" r="3.4"/></g>
+  <path d="m775 168 76-34 76 34-76 36Z" fill="#15112e" opacity=".42"/>
+  <g transform="translate(851 145)"><g class="plate base"><use href="#layer"/></g></g>
+  <g transform="translate(851 119)"><g class="plate middle"><use href="#layer"/></g></g>
+  <g transform="translate(851 93)">
+    <g class="plate cap">
+      <use href="#layer"/>
+      <g fill="none" stroke="#e2ddff" stroke-width="1.5"><path d="m-38 0 38-18 38 18-38 18Z"/><path d="m-23 0 23-11 23 11-23 11Z"/></g>
+    </g>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="59" fill="#b9b1eb" font-family="Consolas,monospace" font-size="17">github / milan-jani</text><text x="44" y="143" fill="#f8f6ff" font-size="83" font-weight="700" letter-spacing="-2">Milan Jani</text><path d="M49 186h27" stroke="#97e4d2" stroke-width="3"/><text x="91" y="194" fill="#d9d5f7" font-size="25" font-weight="500">Data Engineer</text></g>
+</svg>
